@@ -11,8 +11,8 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 ## Capturas
 | | |
 |---|---|
-| ![Pantalla de título](capturas/captura_1.png) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
-| Pantalla de título | Primera aparición de Hyakki |
+| ![Pantalla de título](capturas/captura2.png) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
+| Pantalla de título | El Caballero de Cristal |
 | ![Espacio en rojo](capturas/captura_3.png) | ![Belgarder](capturas/captura_4.png) |
 | Espacio en rojo | Belgarder |
 
