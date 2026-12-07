@@ -13,4 +13,6 @@ Aparte de los obvios, en el juego aparecen algunos personajes que pueden llevar 
 
 ## Términos japoneses
 En el juego hay varios términos que he preferido dejar en japonés para no llevar a confusión. Son los siguientes:
-- **Hokora**: un hokura es un santuario sintoísta en miniatura que puede encontrarse bien en el recinto de un santuario más grande y estar dedicado a los dioses populares, o bien a pie de calle, y que alberga a dioses que no están bajo la jurisdicción de ningún santuario grande.
+- ***Hokora***: un *hokura* es un santuario sintoísta en miniatura que puede encontrarse bien en el recinto de un santuario más grande y estar dedicado a los dioses populares, o bien a pie de calle, y que alberga a dioses que no están bajo la jurisdicción de ningún santuario grande.
+- ***Butsudan***: un *butsudan* es un santuario o altar que suele encontrarse en los hogares budistas japoneses. Se diferencia del *hokora* porque el *butsudan* se encuentra dentro de los hogares, mientras que el *hokora* está al aire libre.
+- ***Kanzashi***: Un *kanzashi* es un ornamento para el cabello que se utiliza en peinados tradicionales japoneses.
