@@ -14,6 +14,12 @@ En el Palacio de Poseidonia, Shiratori recibió la Tabla Esmeralda de manos de H
 
 En ella se describía cómo controlar la sala de energía en el subsuelo; sin embargo, hace mucho tiempo, en la época de la Atlántida, el clan Hyakki había robado una piedra Tuaoi —que acumula energía cósmica en la sala— y el metal oricalco utilizado para controlarlo, ocultándolos en algún lugar espacio-temporal que trasciende el tiempo.
 
+Gracias a su capacidad psíquica para reencarnarse, Shiratori y sus compañeros se reencarnan una y otra vez —como la época de la Guerra de los Cien Años en Francia, cuando Juana de Arco atacaba el castillo de Orléans, o el periodo posterior a la batalla de Sekigahara, en la época de Toyotomi— para luchar contra el clan Hyakki.
+
+Debido a una sobrecarga energética descontrolada, el continente de la Atlántida sigue a la deriva por un espacio transdimensional, y cuando su dimensión se superpone a la de la Tierra, se produce el fenómeno del Triángulo de las Bermudas.
+
+Shiratori y sus compañeros deben recuperar la piedra Tuaoi y el oricalco, y devolverlos a la sala de energía subterránea.
+
 ## Créditos y Atribución
 
 * **Manual original:** *Shiro to kuro no densetsu: Rinne tensei hen* (MSX, 1986). Desarrollado y publicado por Soft Studio WING.
