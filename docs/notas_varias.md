@@ -4,6 +4,7 @@ En este juego interactuamos con varios personajes históricos. Estos son unos br
 - **La Hire**: en realidad un apodo del militar Esteban de Vignolles. Este apodo se lo dieron los ingleses debido a su fiereza, ya que alude a la ira de Dios en la Tierra. Combatió en la guerra de los Cien Años junto a Juana de Arco.
 - **Alençon**: Juan II de Alençon fue un importante aliado militar y amigo de Juana de Arco.
 - **Dunois**: Juan de Dunois dirigió a las tropas francesas durante el asedio de Orleans.
+- **Glasdale**: William Glasdale fue un comandante militar inglés conocido principalmente por su participación en el Sitio de Orleans durante la Guerra de los Cien Años. Algunos intercambios verbales entre Juana y Glasdale que se ven en el juego son muy parecidos a los que ocurrieron realmente.
 - **Yodogimi**: esposa de Toyotomi Hideyoshi, uno de los tres grandes unificadores de Japón. Los otros dos son Oda Nobunaga y Tokugawa Ieyasu.
 
 ## Personajes ficticios
