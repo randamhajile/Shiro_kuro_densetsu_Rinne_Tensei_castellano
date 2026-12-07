@@ -16,3 +16,9 @@ En el juego hay varios términos que he preferido dejar en japonés para no llev
 - ***Hokora***: un *hokura* es un santuario sintoísta en miniatura que puede encontrarse bien en el recinto de un santuario más grande y estar dedicado a los dioses populares, o bien a pie de calle, y que alberga a dioses que no están bajo la jurisdicción de ningún santuario grande.
 - ***Butsudan***: un *butsudan* es un santuario o altar que suele encontrarse en los hogares budistas japoneses. Se diferencia del *hokora* porque el *butsudan* se encuentra dentro de los hogares, mientras que el *hokora* está al aire libre.
 - ***Kanzashi***: Un *kanzashi* es un ornamento para el cabello que se utiliza en peinados tradicionales japoneses.
+
+## Uso de conceptos ya existentes en ficción especulativa
+Debido a que el equipo de programación de WING estaba muy interesado en la ficción especulativa, como por ejemplo la leyenda de la Atlántida, en este juego se nos habla de varios términos:
+- **Piedras Tuaoi**: según el médium estadounidense Edgar Cayce, la piedra Tuaoi (también llamada cristal de fuego) era descrita como un gigantesco cristal cilíndrico de seis lados que servía como núcleo energético de la civilización atlante.
+- **Oricalco**: El oricalco es un metal legendario de brillo rojizo y dorado mencionado por autores clásicos, famoso sobre todo por los relatos de Platón sobre la Atlántida, donde figura como el segundo metal más valioso después del oro. En Japón, también se le conoce como el nombre de *hihi'irokane*, dado que es un metal del mismo color. En esta traducción se ha optado por usar el mismo término "oricalco" en ambos casos, ya que en el texto original se dice que la espada de Yodogimi es de *hihi'irokane*.
+- **Líneas ley**: según la literatura esotérica, son canales o corrientes de energía telúrica o mística de la Tierra que usaban las culturas antiguas.
