@@ -1,18 +1,18 @@
 # Introducción a la historia
 
-l plan de Hyakki para destruir la Tierra fue frustrado por los poderes psíquicos de Shiratori y su equipo, y posteriormente fue encarcelado en el reino celestial.
+El plan de Hyakki para destruir la Tierra fue frustrado por los poderes psíquicos de Shiratori y su equipo, y posteriormente fue encarcelado en el cielo.
 
 Justo cuando la vida volvía a la normalidad en la Tierra, comenzaron a producirse una serie de desapariciones de barcos y aviones en el Triángulo de las Bermudas.
 
-En algunas ocasiones, incluso desaparecieron satélites que orbitaban sobre la zona. Las Naciones Unidas enviaron un buque de investigación para esclarecer los hechos, pero ese buque también desapareció.
+En algunas ocasiones, incluso desaparecieron satélites que orbitaban sobre la zona. La ONU envió un buque de investigación para esclarecer los hechos, pero ese buque también desapareció.
 
-Las Naciones Unidas descifraron la última transmisión de radio y, al darse cuenta de que estos incidentes estaban causados por fenómenos sobrenaturales, encargaron a Shiraishi y a su equipo —que se habían distinguido durante el arco argumental de Hyakki— que investigaran el asunto.
+La ONU pudo descifrar la última transmisión de radio de ese buque y, al darse cuenta de que estos incidentes estaban causados por fenómenos sobrenaturales, encargaron a Shiraishi y a su equipo —que alcanzaron notoriedad en el caso Hyakki— que investigaran el asunto.
 
-Cuando el buque de investigación de Shiraishi entró en el Triángulo de las Bermudas, descubrió un continente desaparecido. Fue su encuentro con el misterioso continente de la Atlántida.
+Cuando el buque de investigación de Shiratori entró en el Triángulo de las Bermudas, descubrió un continente desaparecido. Había encontrado el misterioso continente de la Atlántida.
 
-En el Palacio de Poseidonia, Shiratori recibió la Tabla Esmeralda de manos de Himiko, del Reino Celestial.
+En el Palacio de Poseidonia, Shiratori recibió la Tabla Esmeralda de manos de Himiko desde el cielo.
 
-En ella se describía cómo controlar la cámara de energía subterránea; sin embargo, hace mucho tiempo, en la época de la Atlántida, el clan Hyakki había robado el «Tsuoi-seki» —que acumula energía cósmica en la cámara— y el metal oricalco utilizado para controlarlo, ocultándolos en algún lugar de un espacio transdimensional que trasciende el tiempo.
+En ella se describía cómo controlar la sala de energía en el subsuelo; sin embargo, hace mucho tiempo, en la época de la Atlántida, el clan Hyakki había robado una piedra Tuaoi —que acumula energía cósmica en la sala— y el metal oricalco utilizado para controlarlo, ocultándolos en algún lugar espacio-temporal que trasciende el tiempo.
 
 ## Créditos y Atribución
 
