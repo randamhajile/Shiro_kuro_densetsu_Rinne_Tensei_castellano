@@ -13,8 +13,8 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 |---|---|
 | ![Pantalla de título](capturas/captura2.png) | ![El Caballero de Cristal](capturas/captura1.png) |
 | Pantalla de título | El Caballero de Cristal |
-| ![Espacio en rojo](capturas/captura_3.png) | ![Belgarder](capturas/captura_4.png) |
-| Espacio en rojo | Belgarder |
+| ![Juana de Arco](capturas/captura3.png) | ![Belgarder](capturas/captura_4.png) |
+| Juana de Arco | Belgarder |
 
 ## Qué necesitas
 
