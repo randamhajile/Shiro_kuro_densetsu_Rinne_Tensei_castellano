@@ -61,7 +61,7 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 ## Créditos
 
 * **Juego original:** 白と黒の伝説 ～輪廻転生編～ (Shiro to kuro no densetsu: Rinne tensei hen), Soft Studio Wing, 1986.
-* **Traducción inicial y corrección de bugs:** Claude.
+* **Traducción inicial y corrección de bugs:** Claude (IA).
 * **Traducción final, revisión y edición:** randamhajile.
 * **Imágenes de carátula:** Escaneos obtenidos con fines informativos y de preservación cultural a través de [Game Preservation Society (gamepres.org)](https://gamepres.org).
 * **Licencia:** Este es un proyecto de traducción realizado por fans sin ánimo de lucro. No se distribuye ningún archivo original del juego; para aplicar el parche es necesario disponer de una copia legítima del mismo.
