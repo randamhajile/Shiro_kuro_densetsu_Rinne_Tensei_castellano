@@ -6,7 +6,6 @@ Este título se publicó en 1986 como secuela de *Shiro to Kuro no Densetsu: Hya
 
 La música fue compuesta por el dúo formado por Haruhiko Suno y Masaharu Takeda (con algunas aportaciones de una persona identificada como «Mr. K»). Se dice que este periodo marcó el inicio de colaboraciones compositivas más frecuentes entre Suno y Takeda. En la producción se hizo un uso activo de samplers y sintetizadores digitales; aunque la estética sonora densa y contundente del primer juego es algo menos pronunciada, los ritmos y la progresión dinámica de las pistas pasan a primer plano, lo que da como resultado un mayor nivel de pulido general de la banda sonora.
 
-Además de la versión original en cinta, esta edición incluye una pista remezclada que se dio a conocer posteriormente; esperamos que disfrutéis de ambas.
 
 Playlist:
 
@@ -17,7 +16,7 @@ Playlist:
 | 3 | アトランティス | Atlántida |
 | 4 | 異変 | Anomalía |
 | 5 | 転生I | Reencarnación I |
-| 6 | オルレアンの戦い | Batall de Orleans |
+| 6 | オルレアンの戦い | Batalla de Orleans |
 | 7 | 廃墟 | Ruinas |
 | 8 | 攻撃 | Ataque |
 | 9 | 転生II | Reencarnación II |
