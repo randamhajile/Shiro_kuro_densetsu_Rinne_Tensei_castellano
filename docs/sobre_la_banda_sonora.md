@@ -20,6 +20,8 @@ La música fue compuesta por el dúo formado por Haruhiko Souno y Masaharu Taked
 | 9 | 転生II | Reencarnación II |
 | 10 | 淀君百鬼| Yodogimi Hyakki |
 | 11 | フィナーレ | Final |
+| 12 | 帰還 | Regreso |
+| 13 | バミューダ・トライアングルII | Triángulo de las Bermudas II |
 
 Esta *playlist* no incluye los *remixes* que se hicieron posteriormente, solamente los temas de la banda sonora original.
 
