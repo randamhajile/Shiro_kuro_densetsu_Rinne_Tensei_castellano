@@ -23,7 +23,7 @@ Playlist:
 | 10 | 淀君百鬼| Yodogimi Hyakki |
 | 11 | フィナーレ | Final |
 
-Esta *playlist* no incluye los remixes que se hicieron posteriormente, solamente los de la banda sonora original.
+Esta *playlist* no incluye los *remixes* que se hicieron posteriormente, solamente los temas de la banda sonora original.
 
 ## Fuentes
 - [白と黒の伝説 百鬼編 オリジナル・サウンドトラックス – Project EGG](https://www.amusement-center.com/project/egg/music/?product_id=5379)
