@@ -1,6 +1,6 @@
 ## Algunos detalles sobre la banda sonora del juego
 
-Como ya se indica [aquí](un_poco_de_contexto.md), el juego salió a la venta con una cinta de casete con la banda sonora. En la web Project EGG es posible adquirirla, y esta es la traducción de la información que se puede encontrar:
+Como ya se indica [aquí](un_poco_de_contexto.md), el juego salió a la venta con una cinta de casete con la banda sonora. En la web Project EGG es posible adquirirla en formato digital, y esta es la traducción de la información que se puede encontrar:
 
 Este título se publicó en 1986 como secuela de *Shiro to Kuro no Densetsu: Hyakki-hen* para MSX. Al igual que su predecesor, emplea un enfoque único en el que la música del juego se reproduce a través de una cinta de audio adjunta, un concepto que aquí se ha perfeccionado aún más.
 
