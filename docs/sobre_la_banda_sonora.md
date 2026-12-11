@@ -7,8 +7,6 @@ Este título se publicó en 1986 como secuela de *Shiro to Kuro no Densetsu: Hya
 La música fue compuesta por el dúo formado por Haruhiko Souno y Masaharu Takeda (con algunas aportaciones de una persona identificada como «Mr. K»). Se dice que este periodo marcó el inicio de colaboraciones compositivas más frecuentes entre Souno y Takeda. En la producción se hizo un uso activo de samplers y sintetizadores digitales; aunque la estética sonora densa y contundente del primer juego es algo menos pronunciada, los ritmos y la progresión dinámica de las pistas pasan a primer plano, lo que da como resultado un mayor nivel de pulido general de la banda sonora.
 
 
-Playlist:
-
 | Pista | Título original japonés | Título traducido |
 |---|---|---|
 | 1 | バミューダ・トライアングルI | Triángulo de las Bermudas I |
