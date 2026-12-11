@@ -1,5 +1,5 @@
 # *La Leyenda de la luz y la oscuridad - Reencarnación* en castellano (MSX)
-Traducción completa al castellano del juego *Shiro to kuro no densetsu: Rinne tensei hen* (Soft Wing, 1986) de MSX en su versión de disquete.
+Traducción completa al castellano del juego *Shiro to kuro no densetsu: Rinne tensei hen* (Soft Wing, 1986) de MSX que salió en versión de cinta de cassete y en una recopilación en disquete. En este caso se ha hecho a partir de la versión de disquete. Dicho juego es un *Adventure Game*, tal como se definía en la época.
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F500 (MSX2 japonés).
 
 ## Portadas
@@ -56,7 +56,7 @@ El resultado debe ser este:
 
 ## Pruebas
 
-Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 (emulador openMSX), aplicando la solución que se encuentra en la carpeta docs/.
+Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 (emulador openMSX), aplicando la solución que se encuentra en el fichero de [solución](docs/solucion.pdf).
 
 ## Créditos
 
