@@ -27,7 +27,7 @@ Por otra parte, en el año 1991 salió a la venta una recopilación de los tres 
 | Código de producto | SX-021 (precio de venta indicado: 3.600 yenes) |
 
 ## Fuentes
-- [Legend of White and Black - Rinne Tensei Hen – Generation MSX](https://generation-msx.nl/software/soft-studio-wing/legend-of-white-and-black-rinne-tensei-hen/release/767)
+- [Legend of White and Black - Rinne Tensei Hen – Generation MSX](https://generation-msx.nl/software/soft-studio-wing/legend-of-white-and-black-aska/952)
 - [Legend of White and Black compilation – Generation MSX](https://generation-msx.nl/software/soft-studio-wing/legend-of-white-and-black-compilation/1646)
 - [Shiro to Kuro no Densetsu Soshu Hen – Game Preservation Society](https://www.gamepres.org/en/catalog/?id=8811004882002&cat=1&tab=basic)
 - [*Independent Masters of 80s Japanese Horror Games: A Soft Studio WING retrospective* – YouTube](https://www.youtube.com/watch?v=hVmbnqsryLw&t=760s)
